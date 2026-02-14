@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Valery 🌷</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Sobre que se abre (punto 6) -->
+    <div id="sobre-wrapper" class="sobre-wrapper">
+        <div class="sobre-flap" id="sobre-flap" onclick="abrirSobre()">
+            <span class="sobre-texto">💌 Toca para abrir</span>
+        </div>
+        <div id="pantalla1" class="card card-entrada">
+            <span id="tulipan-principal" class="tulipan-principal" ondblclick="mostrarMensajeSecreto()" title="Doble clic">🌷</span>
+            <h1><span id="nombre-valery" class="nombre-valery" ondblclick="mostrarMensajeSecreto()" title="Doble clic">Valery,</span></h1>
+            <h2 class="pregunta">Will you be my Valentine?</h2>
+            <div>
+                <button class="btn btn-si" onclick="aceptar()">YES! ❤️</button>
+                <button class="btn btn-no" onclick="rechazar()">No... ☹️</button>
+            </div>
+            <p class="dedicatoria">14 de febrero · Para ti, Valery</p>
+        </div>
+    </div>
+
+    <div id="pantalla-no" class="card hidden">
+        <img class="snoopy-img" src="snoopy.jpg" alt="Snoopy triste">
+        <h2>¿Segura, Valery?</h2>
+        <p>Has roto el corazón de Snoopy... 💔</p>
+        <button class="btn btn-si" onclick="regresar()">Darle otra oportunidad</button>
+    </div>
+
+    <div id="pantalla2" class="card card-si hidden">
+        <span class="corazon-latido corazon-latido-1">❤️</span>
+        <span class="corazon-latido corazon-latido-2">💕</span>
+        <span class="corazon-latido corazon-latido-3">❤️</span>
+        <h2 class="titulo-si">¡Sabía que dirías que sí, Valery! 🥂</h2>
+        <div class="itinerario">
+            <div class="item">
+                <span class="item-hora">🕒 <strong>3:00 PM</strong></span>
+                <span class="item-desc">Harmony Spa: Masaje, Facial y Copa 🧖‍♀️</span>
+            </div>
+            <div class="item">
+                <span class="item-hora">🍴 <strong>8:00 PM</strong></span>
+                <span class="item-desc">Cena italiana y vino blanco 🍷</span>
+            </div>
+            <div class="item">
+                <span class="item-hora">🍰 <strong>Postre</strong></span>
+                <span class="item-desc">Un final dulce y delicioso...</span>
+            </div>
+            <div class="item">
+                <span class="item-hora">🔥 <strong>Notte</strong></span>
+                <span class="item-desc">Sexo apasionado y mucho amor.</span>
+            </div>
+        </div>
+        <h3 class="cierre"><span id="texto-cierre"></span><span id="corazon-cierre" class="corazon-final"> ❤️</span></h3>
+        <p class="dedicatoria dedicatoria-si">14 de febrero · Para ti, Valery</p>
+    </div>
+
+    <div id="mensaje-secreto" class="mensaje-secreto hidden" onclick="cerrarMensajeSecreto(event)">
+        <div class="mensaje-secreto-caja">
+            <button type="button" class="mensaje-secreto-cerrar" onclick="cerrarMensajeSecreto(event)" aria-label="Cerrar">×</button>
+            <div class="mensaje-secreto-texto">
+                <p>Te amo, Valery. Eres luz en mi noche oscura y risas en mis momentos tristes. No te quiero perder.</p>
+                <p>Hemos pasado por muchas cosas, buenas y malas, pero siempre juntos. Gracias por tu amor, tu paciencia y por todo lo que me das. 💕</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="corazones-lluvia" class="corazones-lluvia" aria-hidden="true"></div>
+
+    <div id="player" class="youtube-player"></div>
+
+    <audio id="audio-valentin" src="Lana-Del-Rey-Young-And-Beautiful-(Kxrma.com).mp3" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
